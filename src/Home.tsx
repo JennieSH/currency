@@ -54,7 +54,19 @@ export default function Home({ state, setState, rates, lang, t, onOpenList, onOp
   const isDesktop = useIsDesktop();
   const inputOpen = state.inputOpen || isDesktop;
   const amount = evaluate(expr);
-  const rateTable = rates.status === 'ok' ? rates.data.rates : null;
+
+  // When the keypad opens or another card becomes active, make sure that card
+  // is visible above the keypad instead of hidden behind it.
+  const showKeypad = inputOpen && pinned.length > 0;
+  useEffect(() => {
+    if (!showKeypad) return;
+    const frame = requestAnimationFrame(() => {
+      document
+        .querySelector(`.card-row[data-code="${active}"]`)
+        ?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [active, showKeypad]);  const rateTable = rates.status === 'ok' ? rates.data.rates : null;
 
   const valueOf = (code: string) => {
     if (code === active) return amount;
@@ -137,7 +149,7 @@ export default function Home({ state, setState, rates, lang, t, onOpenList, onOp
         </main>
       </div>
 
-      {inputOpen && pinned.length > 0 && (
+      {showKeypad && (
         <Keypad
           onKey={press}
           onClose={isDesktop ? undefined : () => setState((s) => ({ ...s, inputOpen: false }))}
@@ -319,7 +331,7 @@ function CardList({
         const dragging = drag?.code === code;
         const x = swipe?.code === code ? swipe.x : 0;
         return (
-          <div key={code} className={`card-row${dragging ? ' dragging' : ''}`} style={dragging ? { transform: `translateY(${drag.dy}px)` } : undefined}>
+          <div key={code} data-code={code} className={`card-row${dragging ? ' dragging' : ''}`} style={dragging ? { transform: `translateY(${drag.dy}px)` } : undefined}>
             {x !== 0 && (
               <button className="unpin" onClick={() => { setSwipe(null); onUnpin(code); }}>
                 {unpinLabel}

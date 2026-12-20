@@ -102,6 +102,7 @@ a { color: inherit; }
 .card-list { display: flex; flex-direction: column; gap: 10px; }
 
 .card-row {
+  scroll-margin: 12px;
   position: relative;
   border-radius: var(--radius);
   touch-action: pan-y;
