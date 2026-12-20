@@ -6,7 +6,7 @@ import { evaluate, hasOperator, pressKey, type Key } from './lib/expr';
 import { formatAmount, formatExpression } from './lib/format';
 import { STALE_AFTER_SECONDS, type RatesState } from './rates';
 import type { AppState } from './store';
-import { IconClose, IconList } from './icons';
+import { IconClose, IconGear, IconList } from './icons';
 
 type Props = {
   state: AppState;
@@ -15,8 +15,23 @@ type Props = {
   lang: Lang;
   t: Strings;
   onOpenList: () => void;
+  onOpenSettings: () => void;
   onUnpin: (code: string) => void;
 };
+
+const DESKTOP_QUERY = '(min-width: 900px)';
+
+/** True on desktop-width screens, where the keypad is always shown. */
+function useIsDesktop(): boolean {
+  const [match, setMatch] = useState(() => matchMedia(DESKTOP_QUERY).matches);
+  useEffect(() => {
+    const mq = matchMedia(DESKTOP_QUERY);
+    const on = () => setMatch(mq.matches);
+    mq.addEventListener('change', on);
+    return () => mq.removeEventListener('change', on);
+  }, []);
+  return match;
+}
 
 const LONG_PRESS_MS = 400;
 const MOVE_SLOP = 8;
@@ -34,8 +49,10 @@ function fontSizeFor(text: string): number {
   return len <= 10 ? 34 : Math.max(16, Math.floor((34 * 10) / len));
 }
 
-export default function Home({ state, setState, rates, lang, t, onOpenList, onUnpin }: Props) {
-  const { pinned, active, expr, fresh, inputOpen } = state;
+export default function Home({ state, setState, rates, lang, t, onOpenList, onOpenSettings, onUnpin }: Props) {
+  const { pinned, active, expr, fresh } = state;
+  const isDesktop = useIsDesktop();
+  const inputOpen = state.inputOpen || isDesktop;
   const amount = evaluate(expr);
   const rateTable = rates.status === 'ok' ? rates.data.rates : null;
 
@@ -112,8 +129,9 @@ export default function Home({ state, setState, rates, lang, t, onOpenList, onUn
       {inputOpen && pinned.length > 0 ? (
         <Keypad
           onKey={press}
-          onClose={() => setState((s) => ({ ...s, inputOpen: false }))}
+          onClose={isDesktop ? undefined : () => setState((s) => ({ ...s, inputOpen: false }))}
           onList={onOpenList}
+          onSettings={onOpenSettings}
           t={t}
         />
       ) : (
@@ -137,12 +155,31 @@ function RatesBanner({ rates, lang, t }: { rates: RatesState; lang: Lang; t: Str
 
 const KEYS: (Key | 'C')[] = ['7', '8', '9', '×', '4', '5', '6', '÷', '1', '2', '3', '−', '0', '.', 'C', '+'];
 
-function Keypad({ onKey, onClose, onList, t }: { onKey: (k: Key | 'C') => void; onClose: () => void; onList: () => void; t: Strings }) {
+function Keypad({
+  onKey,
+  onClose,
+  onList,
+  onSettings,
+  t,
+}: {
+  onKey: (k: Key | 'C') => void;
+  onClose?: () => void;
+  onList: () => void;
+  onSettings: () => void;
+  t: Strings;
+}) {
   return (
     <section className="keypad">
       <div className="keypad-bar">
-        <button className="tool" onClick={onClose} aria-label={t.closeInput}><IconClose /></button>
-        <button className="tool" onClick={onList} aria-label={t.currencyList}><IconList /></button>
+        {onClose ? (
+          <button className="tool" onClick={onClose} aria-label={t.closeInput}><IconClose /></button>
+        ) : (
+          <span className="tool-spacer" />
+        )}
+        <span className="keypad-tools">
+          <button className="tool" onClick={onSettings} aria-label={t.settings}><IconGear /></button>
+          <button className="tool" onClick={onList} aria-label={t.currencyList}><IconList /></button>
+        </span>
       </div>
       <div className="keys">
         {KEYS.map((k) => (

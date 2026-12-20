@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { strings, systemLang, type Lang } from './i18n';
 import { useRates } from './rates';
 import { useAppState } from './store';
@@ -44,6 +44,12 @@ export default function App() {
   const { view, go } = useView();
   const lang: Lang = state.lang === 'auto' ? systemLang() : state.lang;
   const t = strings(lang);
+  // Settings can be opened from home or from the list; go back to where it came from.
+  const settingsFrom = useRef<'home' | 'list'>('list');
+  const openSettings = (from: 'home' | 'list') => {
+    settingsFrom.current = from;
+    go('settings');
+  };
   useTheme(state.theme);
 
   useEffect(() => {
@@ -65,11 +71,11 @@ export default function App() {
         t={t}
         onToggle={togglePin}
         onBack={() => go('home')}
-        onSettings={() => go('settings')}
+        onSettings={() => openSettings('list')}
       />
     );
   if (view === 'settings')
-    return <Settings state={state} setState={setState} rates={rates} lang={lang} t={t} onBack={() => go('list')} />;
+    return <Settings state={state} setState={setState} rates={rates} lang={lang} t={t} onBack={() => go(settingsFrom.current)} />;
 
   return (
     <Home
@@ -79,6 +85,7 @@ export default function App() {
       lang={lang}
       t={t}
       onOpenList={() => go('list')}
+      onOpenSettings={() => openSettings('home')}
       onUnpin={togglePin}
     />
   );
