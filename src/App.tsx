@@ -1,0 +1,85 @@
+import { useEffect, useState } from 'react';
+import { strings, systemLang, type Lang } from './i18n';
+import { useRates } from './rates';
+import { useAppState } from './store';
+import Home from './Home';
+import ListPage from './ListPage';
+import Settings from './Settings';
+
+type View = 'home' | 'list' | 'settings';
+
+const viewFromHash = (): View =>
+  location.hash === '#/list' ? 'list' : location.hash === '#/settings' ? 'settings' : 'home';
+
+function useView() {
+  const [view, setView] = useState<View>(viewFromHash);
+  useEffect(() => {
+    const on = () => setView(viewFromHash());
+    window.addEventListener('hashchange', on);
+    return () => window.removeEventListener('hashchange', on);
+  }, []);
+  const go = (v: View) => {
+    location.hash = v === 'home' ? '' : `/${v}`;
+  };
+  return { view, go };
+}
+
+function useTheme(pref: 'auto' | 'light' | 'dark') {
+  useEffect(() => {
+    const mq = matchMedia('(prefers-color-scheme: dark)');
+    const apply = () => {
+      const theme = pref === 'auto' ? (mq.matches ? 'dark' : 'light') : pref;
+      document.documentElement.dataset.theme = theme;
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#262624' : '#F5F4EE');
+    };
+    apply();
+    mq.addEventListener('change', apply);
+    return () => mq.removeEventListener('change', apply);
+  }, [pref]);
+}
+
+export default function App() {
+  const [state, setState] = useAppState();
+  const rates = useRates();
+  const { view, go } = useView();
+  const lang: Lang = state.lang === 'auto' ? systemLang() : state.lang;
+  const t = strings(lang);
+  useTheme(state.theme);
+
+  useEffect(() => {
+    document.documentElement.lang = lang === 'zh' ? 'zh-Hant' : 'en';
+  }, [lang]);
+
+  const togglePin = (code: string) =>
+    setState((s) => {
+      const pinned = s.pinned.includes(code) ? s.pinned.filter((c) => c !== code) : [...s.pinned, code];
+      const active = pinned.includes(s.active) ? s.active : (pinned[0] ?? s.active);
+      return { ...s, pinned, active, fresh: active !== s.active ? true : s.fresh };
+    });
+
+  if (view === 'list')
+    return (
+      <ListPage
+        pinned={state.pinned}
+        lang={lang}
+        t={t}
+        onToggle={togglePin}
+        onBack={() => go('home')}
+        onSettings={() => go('settings')}
+      />
+    );
+  if (view === 'settings')
+    return <Settings state={state} setState={setState} rates={rates} lang={lang} t={t} onBack={() => go('list')} />;
+
+  return (
+    <Home
+      state={state}
+      setState={setState}
+      rates={rates}
+      lang={lang}
+      t={t}
+      onOpenList={() => go('list')}
+      onUnpin={togglePin}
+    />
+  );
+}

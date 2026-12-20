@@ -1,0 +1,1994 @@
+[
+ {
+  "code": "AED",
+  "flag": "ae",
+  "nameZh": "阿拉伯聯合大公國迪爾汗",
+  "nameEn": "United Arab Emirates Dirham",
+  "countriesZh": [
+   "阿拉伯聯合大公國"
+  ],
+  "countriesEn": [
+   "United Arab Emirates"
+  ]
+ },
+ {
+  "code": "AFN",
+  "flag": "af",
+  "nameZh": "阿富汗尼",
+  "nameEn": "Afghan Afghani",
+  "countriesZh": [
+   "阿富汗"
+  ],
+  "countriesEn": [
+   "Afghanistan"
+  ]
+ },
+ {
+  "code": "ALL",
+  "flag": "al",
+  "nameZh": "阿爾巴尼亞列克",
+  "nameEn": "Albanian Lek",
+  "countriesZh": [
+   "阿爾巴尼亞"
+  ],
+  "countriesEn": [
+   "Albania"
+  ]
+ },
+ {
+  "code": "AMD",
+  "flag": "am",
+  "nameZh": "亞美尼亞德拉姆",
+  "nameEn": "Armenian Dram",
+  "countriesZh": [
+   "亞美尼亞"
+  ],
+  "countriesEn": [
+   "Armenia"
+  ]
+ },
+ {
+  "code": "AOA",
+  "flag": "ao",
+  "nameZh": "安哥拉寬扎",
+  "nameEn": "Angolan Kwanza",
+  "countriesZh": [
+   "安哥拉"
+  ],
+  "countriesEn": [
+   "Angola"
+  ]
+ },
+ {
+  "code": "ARS",
+  "flag": "ar",
+  "nameZh": "阿根廷披索",
+  "nameEn": "Argentine Peso",
+  "countriesZh": [
+   "阿根廷"
+  ],
+  "countriesEn": [
+   "Argentina"
+  ]
+ },
+ {
+  "code": "AUD",
+  "flag": "au",
+  "nameZh": "澳幣",
+  "nameEn": "Australian Dollar",
+  "countriesZh": [
+   "澳洲",
+   "吉里巴斯",
+   "諾魯",
+   "吐瓦魯"
+  ],
+  "countriesEn": [
+   "Australia",
+   "Kiribati",
+   "Nauru",
+   "Tuvalu"
+  ]
+ },
+ {
+  "code": "AWG",
+  "flag": "aw",
+  "nameZh": "阿路巴盾",
+  "nameEn": "Aruban Florin",
+  "countriesZh": [
+   "荷屬阿魯巴"
+  ],
+  "countriesEn": [
+   "Aruba"
+  ]
+ },
+ {
+  "code": "AZN",
+  "flag": "az",
+  "nameZh": "亞塞拜然馬納特",
+  "nameEn": "Azerbaijani Manat",
+  "countriesZh": [
+   "亞塞拜然"
+  ],
+  "countriesEn": [
+   "Azerbaijan"
+  ]
+ },
+ {
+  "code": "BAM",
+  "flag": "ba",
+  "nameZh": "波赫可兌換馬克",
+  "nameEn": "Bosnia-Herzegovina Convertible Mark",
+  "countriesZh": [
+   "波士尼亞與赫塞哥維納"
+  ],
+  "countriesEn": [
+   "Bosnia & Herzegovina"
+  ]
+ },
+ {
+  "code": "BBD",
+  "flag": "bb",
+  "nameZh": "巴貝多元",
+  "nameEn": "Barbadian Dollar",
+  "countriesZh": [
+   "巴貝多"
+  ],
+  "countriesEn": [
+   "Barbados"
+  ]
+ },
+ {
+  "code": "BDT",
+  "flag": "bd",
+  "nameZh": "孟加拉塔卡",
+  "nameEn": "Bangladeshi Taka",
+  "countriesZh": [
+   "孟加拉"
+  ],
+  "countriesEn": [
+   "Bangladesh"
+  ]
+ },
+ {
+  "code": "BGN",
+  "flag": "bg",
+  "nameZh": "保加利亞新列弗",
+  "nameEn": "Bulgarian Lev",
+  "countriesZh": [
+   "保加利亞"
+  ],
+  "countriesEn": [
+   "Bulgaria"
+  ]
+ },
+ {
+  "code": "BHD",
+  "flag": "bh",
+  "nameZh": "巴林第納爾",
+  "nameEn": "Bahraini Dinar",
+  "countriesZh": [
+   "巴林"
+  ],
+  "countriesEn": [
+   "Bahrain"
+  ]
+ },
+ {
+  "code": "BIF",
+  "flag": "bi",
+  "nameZh": "蒲隆地法郎",
+  "nameEn": "Burundian Franc",
+  "countriesZh": [
+   "蒲隆地"
+  ],
+  "countriesEn": [
+   "Burundi"
+  ]
+ },
+ {
+  "code": "BMD",
+  "flag": "bm",
+  "nameZh": "百慕達幣",
+  "nameEn": "Bermudan Dollar",
+  "countriesZh": [
+   "百慕達"
+  ],
+  "countriesEn": [
+   "Bermuda"
+  ]
+ },
+ {
+  "code": "BND",
+  "flag": "bn",
+  "nameZh": "汶萊元",
+  "nameEn": "Brunei Dollar",
+  "countriesZh": [
+   "汶萊"
+  ],
+  "countriesEn": [
+   "Brunei"
+  ]
+ },
+ {
+  "code": "BOB",
+  "flag": "bo",
+  "nameZh": "玻利維亞諾",
+  "nameEn": "Bolivian Boliviano",
+  "countriesZh": [
+   "玻利維亞"
+  ],
+  "countriesEn": [
+   "Bolivia"
+  ]
+ },
+ {
+  "code": "BRL",
+  "flag": "br",
+  "nameZh": "巴西雷亞爾",
+  "nameEn": "Brazilian Real",
+  "countriesZh": [
+   "巴西"
+  ],
+  "countriesEn": [
+   "Brazil"
+  ]
+ },
+ {
+  "code": "BSD",
+  "flag": "bs",
+  "nameZh": "巴哈馬元",
+  "nameEn": "Bahamian Dollar",
+  "countriesZh": [
+   "巴哈馬"
+  ],
+  "countriesEn": [
+   "Bahamas"
+  ]
+ },
+ {
+  "code": "BTN",
+  "flag": "bt",
+  "nameZh": "不丹那特倫",
+  "nameEn": "Bhutanese Ngultrum",
+  "countriesZh": [
+   "不丹"
+  ],
+  "countriesEn": [
+   "Bhutan"
+  ]
+ },
+ {
+  "code": "BWP",
+  "flag": "bw",
+  "nameZh": "波札那普拉",
+  "nameEn": "Botswanan Pula",
+  "countriesZh": [
+   "波札那"
+  ],
+  "countriesEn": [
+   "Botswana"
+  ]
+ },
+ {
+  "code": "BYN",
+  "flag": "by",
+  "nameZh": "白俄羅斯盧布",
+  "nameEn": "Belarusian Ruble",
+  "countriesZh": [
+   "白俄羅斯"
+  ],
+  "countriesEn": [
+   "Belarus"
+  ]
+ },
+ {
+  "code": "BZD",
+  "flag": "bz",
+  "nameZh": "貝里斯元",
+  "nameEn": "Belize Dollar",
+  "countriesZh": [
+   "貝里斯"
+  ],
+  "countriesEn": [
+   "Belize"
+  ]
+ },
+ {
+  "code": "CAD",
+  "flag": "ca",
+  "nameZh": "加幣",
+  "nameEn": "Canadian Dollar",
+  "countriesZh": [
+   "加拿大"
+  ],
+  "countriesEn": [
+   "Canada"
+  ]
+ },
+ {
+  "code": "CDF",
+  "flag": "cd",
+  "nameZh": "剛果法郎",
+  "nameEn": "Congolese Franc",
+  "countriesZh": [
+   "剛果（金夏沙）"
+  ],
+  "countriesEn": [
+   "Congo - Kinshasa"
+  ]
+ },
+ {
+  "code": "CHF",
+  "flag": "ch",
+  "nameZh": "瑞士法郎",
+  "nameEn": "Swiss Franc",
+  "countriesZh": [
+   "瑞士",
+   "列支敦斯登"
+  ],
+  "countriesEn": [
+   "Switzerland",
+   "Liechtenstein"
+  ]
+ },
+ {
+  "code": "CLP",
+  "flag": "cl",
+  "nameZh": "智利披索",
+  "nameEn": "Chilean Peso",
+  "countriesZh": [
+   "智利"
+  ],
+  "countriesEn": [
+   "Chile"
+  ]
+ },
+ {
+  "code": "CNY",
+  "flag": "cn",
+  "nameZh": "人民幣",
+  "nameEn": "Chinese Yuan",
+  "countriesZh": [
+   "中國"
+  ],
+  "countriesEn": [
+   "China"
+  ]
+ },
+ {
+  "code": "COP",
+  "flag": "co",
+  "nameZh": "哥倫比亞披索",
+  "nameEn": "Colombian Peso",
+  "countriesZh": [
+   "哥倫比亞"
+  ],
+  "countriesEn": [
+   "Colombia"
+  ]
+ },
+ {
+  "code": "CRC",
+  "flag": "cr",
+  "nameZh": "哥斯大黎加科朗",
+  "nameEn": "Costa Rican Colón",
+  "countriesZh": [
+   "哥斯大黎加"
+  ],
+  "countriesEn": [
+   "Costa Rica"
+  ]
+ },
+ {
+  "code": "CUP",
+  "flag": "cu",
+  "nameZh": "古巴披索",
+  "nameEn": "Cuban Peso",
+  "countriesZh": [
+   "古巴"
+  ],
+  "countriesEn": [
+   "Cuba"
+  ]
+ },
+ {
+  "code": "CVE",
+  "flag": "cv",
+  "nameZh": "維德角埃斯庫多",
+  "nameEn": "Cape Verdean Escudo",
+  "countriesZh": [
+   "維德角"
+  ],
+  "countriesEn": [
+   "Cape Verde"
+  ]
+ },
+ {
+  "code": "CZK",
+  "flag": "cz",
+  "nameZh": "捷克克朗",
+  "nameEn": "Czech Koruna",
+  "countriesZh": [
+   "捷克"
+  ],
+  "countriesEn": [
+   "Czechia"
+  ]
+ },
+ {
+  "code": "DJF",
+  "flag": "dj",
+  "nameZh": "吉布地法郎",
+  "nameEn": "Djiboutian Franc",
+  "countriesZh": [
+   "吉布地"
+  ],
+  "countriesEn": [
+   "Djibouti"
+  ]
+ },
+ {
+  "code": "DKK",
+  "flag": "dk",
+  "nameZh": "丹麥克朗",
+  "nameEn": "Danish Krone",
+  "countriesZh": [
+   "丹麥",
+   "法羅群島",
+   "格陵蘭"
+  ],
+  "countriesEn": [
+   "Denmark",
+   "Faroe Islands",
+   "Greenland"
+  ]
+ },
+ {
+  "code": "DOP",
+  "flag": "do",
+  "nameZh": "多明尼加披索",
+  "nameEn": "Dominican Peso",
+  "countriesZh": [
+   "多明尼加共和國"
+  ],
+  "countriesEn": [
+   "Dominican Republic"
+  ]
+ },
+ {
+  "code": "DZD",
+  "flag": "dz",
+  "nameZh": "阿爾及利亞第納爾",
+  "nameEn": "Algerian Dinar",
+  "countriesZh": [
+   "阿爾及利亞"
+  ],
+  "countriesEn": [
+   "Algeria"
+  ]
+ },
+ {
+  "code": "EGP",
+  "flag": "eg",
+  "nameZh": "埃及鎊",
+  "nameEn": "Egyptian Pound",
+  "countriesZh": [
+   "埃及"
+  ],
+  "countriesEn": [
+   "Egypt"
+  ]
+ },
+ {
+  "code": "ERN",
+  "flag": "er",
+  "nameZh": "厄利垂亞納可法",
+  "nameEn": "Eritrean Nakfa",
+  "countriesZh": [
+   "厄利垂亞"
+  ],
+  "countriesEn": [
+   "Eritrea"
+  ]
+ },
+ {
+  "code": "ETB",
+  "flag": "et",
+  "nameZh": "衣索比亞比爾",
+  "nameEn": "Ethiopian Birr",
+  "countriesZh": [
+   "衣索比亞"
+  ],
+  "countriesEn": [
+   "Ethiopia"
+  ]
+ },
+ {
+  "code": "EUR",
+  "flag": "european_union",
+  "nameZh": "歐元",
+  "nameEn": "Euro",
+  "countriesZh": [
+   "奧地利",
+   "比利時",
+   "克羅埃西亞",
+   "賽普勒斯",
+   "愛沙尼亞",
+   "芬蘭",
+   "法國",
+   "德國",
+   "希臘",
+   "愛爾蘭",
+   "義大利",
+   "拉脫維亞",
+   "立陶宛",
+   "盧森堡",
+   "馬爾他",
+   "荷蘭",
+   "葡萄牙",
+   "斯洛伐克",
+   "斯洛維尼亞",
+   "西班牙",
+   "安道爾",
+   "摩納哥",
+   "聖馬利諾",
+   "梵蒂岡",
+   "蒙特內哥羅",
+   "科索沃"
+  ],
+  "countriesEn": [
+   "Austria",
+   "Belgium",
+   "Croatia",
+   "Cyprus",
+   "Estonia",
+   "Finland",
+   "France",
+   "Germany",
+   "Greece",
+   "Ireland",
+   "Italy",
+   "Latvia",
+   "Lithuania",
+   "Luxembourg",
+   "Malta",
+   "Netherlands",
+   "Portugal",
+   "Slovakia",
+   "Slovenia",
+   "Spain",
+   "Andorra",
+   "Monaco",
+   "San Marino",
+   "Vatican City",
+   "Montenegro",
+   "Kosovo"
+  ]
+ },
+ {
+  "code": "FJD",
+  "flag": "fj",
+  "nameZh": "斐濟元",
+  "nameEn": "Fijian Dollar",
+  "countriesZh": [
+   "斐濟"
+  ],
+  "countriesEn": [
+   "Fiji"
+  ]
+ },
+ {
+  "code": "FKP",
+  "flag": "fk",
+  "nameZh": "福克蘭群島鎊",
+  "nameEn": "Falkland Islands Pound",
+  "countriesZh": [
+   "福克蘭群島"
+  ],
+  "countriesEn": [
+   "Falkland Islands"
+  ]
+ },
+ {
+  "code": "GBP",
+  "flag": "gb",
+  "nameZh": "英鎊",
+  "nameEn": "British Pound",
+  "countriesZh": [
+   "英國",
+   "根息",
+   "澤西島",
+   "曼島"
+  ],
+  "countriesEn": [
+   "United Kingdom",
+   "Guernsey",
+   "Jersey",
+   "Isle of Man"
+  ]
+ },
+ {
+  "code": "GEL",
+  "flag": "ge",
+  "nameZh": "喬治亞拉里",
+  "nameEn": "Georgian Lari",
+  "countriesZh": [
+   "喬治亞"
+  ],
+  "countriesEn": [
+   "Georgia"
+  ]
+ },
+ {
+  "code": "GHS",
+  "flag": "gh",
+  "nameZh": "迦納塞地",
+  "nameEn": "Ghanaian Cedi",
+  "countriesZh": [
+   "迦納"
+  ],
+  "countriesEn": [
+   "Ghana"
+  ]
+ },
+ {
+  "code": "GIP",
+  "flag": "gi",
+  "nameZh": "直布羅陀鎊",
+  "nameEn": "Gibraltar Pound",
+  "countriesZh": [
+   "直布羅陀"
+  ],
+  "countriesEn": [
+   "Gibraltar"
+  ]
+ },
+ {
+  "code": "GMD",
+  "flag": "gm",
+  "nameZh": "甘比亞達拉西",
+  "nameEn": "Gambian Dalasi",
+  "countriesZh": [
+   "甘比亞"
+  ],
+  "countriesEn": [
+   "Gambia"
+  ]
+ },
+ {
+  "code": "GNF",
+  "flag": "gn",
+  "nameZh": "幾內亞法郎",
+  "nameEn": "Guinean Franc",
+  "countriesZh": [
+   "幾內亞"
+  ],
+  "countriesEn": [
+   "Guinea"
+  ]
+ },
+ {
+  "code": "GTQ",
+  "flag": "gt",
+  "nameZh": "瓜地馬拉格查爾",
+  "nameEn": "Guatemalan Quetzal",
+  "countriesZh": [
+   "瓜地馬拉"
+  ],
+  "countriesEn": [
+   "Guatemala"
+  ]
+ },
+ {
+  "code": "GYD",
+  "flag": "gy",
+  "nameZh": "圭亞那元",
+  "nameEn": "Guyanaese Dollar",
+  "countriesZh": [
+   "蓋亞那"
+  ],
+  "countriesEn": [
+   "Guyana"
+  ]
+ },
+ {
+  "code": "HKD",
+  "flag": "hk",
+  "nameZh": "港幣",
+  "nameEn": "Hong Kong Dollar",
+  "countriesZh": [
+   "中國香港特別行政區"
+  ],
+  "countriesEn": [
+   "Hong Kong SAR China"
+  ]
+ },
+ {
+  "code": "HNL",
+  "flag": "hn",
+  "nameZh": "洪都拉斯倫皮拉",
+  "nameEn": "Honduran Lempira",
+  "countriesZh": [
+   "宏都拉斯"
+  ],
+  "countriesEn": [
+   "Honduras"
+  ]
+ },
+ {
+  "code": "HTG",
+  "flag": "ht",
+  "nameZh": "海地古德",
+  "nameEn": "Haitian Gourde",
+  "countriesZh": [
+   "海地"
+  ],
+  "countriesEn": [
+   "Haiti"
+  ]
+ },
+ {
+  "code": "HUF",
+  "flag": "hu",
+  "nameZh": "匈牙利福林",
+  "nameEn": "Hungarian Forint",
+  "countriesZh": [
+   "匈牙利"
+  ],
+  "countriesEn": [
+   "Hungary"
+  ]
+ },
+ {
+  "code": "IDR",
+  "flag": "id",
+  "nameZh": "印尼盾",
+  "nameEn": "Indonesian Rupiah",
+  "countriesZh": [
+   "印尼"
+  ],
+  "countriesEn": [
+   "Indonesia"
+  ]
+ },
+ {
+  "code": "ILS",
+  "flag": "il",
+  "nameZh": "以色列新謝克爾",
+  "nameEn": "Israeli New Shekel",
+  "countriesZh": [
+   "以色列",
+   "巴勒斯坦自治區"
+  ],
+  "countriesEn": [
+   "Israel",
+   "Palestinian Territories"
+  ]
+ },
+ {
+  "code": "INR",
+  "flag": "in",
+  "nameZh": "印度盧比",
+  "nameEn": "Indian Rupee",
+  "countriesZh": [
+   "印度"
+  ],
+  "countriesEn": [
+   "India"
+  ]
+ },
+ {
+  "code": "IQD",
+  "flag": "iq",
+  "nameZh": "伊拉克第納爾",
+  "nameEn": "Iraqi Dinar",
+  "countriesZh": [
+   "伊拉克"
+  ],
+  "countriesEn": [
+   "Iraq"
+  ]
+ },
+ {
+  "code": "IRR",
+  "flag": "ir",
+  "nameZh": "伊朗里亞爾",
+  "nameEn": "Iranian Rial",
+  "countriesZh": [
+   "伊朗"
+  ],
+  "countriesEn": [
+   "Iran"
+  ]
+ },
+ {
+  "code": "ISK",
+  "flag": "is",
+  "nameZh": "冰島克朗",
+  "nameEn": "Icelandic Króna",
+  "countriesZh": [
+   "冰島"
+  ],
+  "countriesEn": [
+   "Iceland"
+  ]
+ },
+ {
+  "code": "JMD",
+  "flag": "jm",
+  "nameZh": "牙買加元",
+  "nameEn": "Jamaican Dollar",
+  "countriesZh": [
+   "牙買加"
+  ],
+  "countriesEn": [
+   "Jamaica"
+  ]
+ },
+ {
+  "code": "JOD",
+  "flag": "jo",
+  "nameZh": "約旦第納爾",
+  "nameEn": "Jordanian Dinar",
+  "countriesZh": [
+   "約旦"
+  ],
+  "countriesEn": [
+   "Jordan"
+  ]
+ },
+ {
+  "code": "JPY",
+  "flag": "jp",
+  "nameZh": "日圓",
+  "nameEn": "Japanese Yen",
+  "countriesZh": [
+   "日本"
+  ],
+  "countriesEn": [
+   "Japan"
+  ]
+ },
+ {
+  "code": "KES",
+  "flag": "ke",
+  "nameZh": "肯尼亞先令",
+  "nameEn": "Kenyan Shilling",
+  "countriesZh": [
+   "肯亞"
+  ],
+  "countriesEn": [
+   "Kenya"
+  ]
+ },
+ {
+  "code": "KGS",
+  "flag": "kg",
+  "nameZh": "吉爾吉斯索姆",
+  "nameEn": "Kyrgyz Som",
+  "countriesZh": [
+   "吉爾吉斯"
+  ],
+  "countriesEn": [
+   "Kyrgyzstan"
+  ]
+ },
+ {
+  "code": "KHR",
+  "flag": "kh",
+  "nameZh": "柬埔寨瑞爾",
+  "nameEn": "Cambodian Riel",
+  "countriesZh": [
+   "柬埔寨"
+  ],
+  "countriesEn": [
+   "Cambodia"
+  ]
+ },
+ {
+  "code": "KMF",
+  "flag": "km",
+  "nameZh": "科摩羅法郎",
+  "nameEn": "Comorian Franc",
+  "countriesZh": [
+   "葛摩"
+  ],
+  "countriesEn": [
+   "Comoros"
+  ]
+ },
+ {
+  "code": "KRW",
+  "flag": "kr",
+  "nameZh": "韓元",
+  "nameEn": "South Korean Won",
+  "countriesZh": [
+   "南韓"
+  ],
+  "countriesEn": [
+   "South Korea"
+  ]
+ },
+ {
+  "code": "KWD",
+  "flag": "kw",
+  "nameZh": "科威特第納爾",
+  "nameEn": "Kuwaiti Dinar",
+  "countriesZh": [
+   "科威特"
+  ],
+  "countriesEn": [
+   "Kuwait"
+  ]
+ },
+ {
+  "code": "KYD",
+  "flag": "ky",
+  "nameZh": "開曼群島元",
+  "nameEn": "Cayman Islands Dollar",
+  "countriesZh": [
+   "開曼群島"
+  ],
+  "countriesEn": [
+   "Cayman Islands"
+  ]
+ },
+ {
+  "code": "KZT",
+  "flag": "kz",
+  "nameZh": "哈薩克堅戈",
+  "nameEn": "Kazakhstani Tenge",
+  "countriesZh": [
+   "哈薩克"
+  ],
+  "countriesEn": [
+   "Kazakhstan"
+  ]
+ },
+ {
+  "code": "LAK",
+  "flag": "la",
+  "nameZh": "寮國基普",
+  "nameEn": "Laotian Kip",
+  "countriesZh": [
+   "寮國"
+  ],
+  "countriesEn": [
+   "Laos"
+  ]
+ },
+ {
+  "code": "LBP",
+  "flag": "lb",
+  "nameZh": "黎巴嫩鎊",
+  "nameEn": "Lebanese Pound",
+  "countriesZh": [
+   "黎巴嫩"
+  ],
+  "countriesEn": [
+   "Lebanon"
+  ]
+ },
+ {
+  "code": "LKR",
+  "flag": "lk",
+  "nameZh": "斯里蘭卡盧比",
+  "nameEn": "Sri Lankan Rupee",
+  "countriesZh": [
+   "斯里蘭卡"
+  ],
+  "countriesEn": [
+   "Sri Lanka"
+  ]
+ },
+ {
+  "code": "LRD",
+  "flag": "lr",
+  "nameZh": "賴比瑞亞元",
+  "nameEn": "Liberian Dollar",
+  "countriesZh": [
+   "賴比瑞亞"
+  ],
+  "countriesEn": [
+   "Liberia"
+  ]
+ },
+ {
+  "code": "LSL",
+  "flag": "ls",
+  "nameZh": "賴索托洛蒂",
+  "nameEn": "Lesotho Loti",
+  "countriesZh": [
+   "賴索托"
+  ],
+  "countriesEn": [
+   "Lesotho"
+  ]
+ },
+ {
+  "code": "LYD",
+  "flag": "ly",
+  "nameZh": "利比亞第納爾",
+  "nameEn": "Libyan Dinar",
+  "countriesZh": [
+   "利比亞"
+  ],
+  "countriesEn": [
+   "Libya"
+  ]
+ },
+ {
+  "code": "MAD",
+  "flag": "ma",
+  "nameZh": "摩洛哥迪拉姆",
+  "nameEn": "Moroccan Dirham",
+  "countriesZh": [
+   "摩洛哥",
+   "西撒哈拉"
+  ],
+  "countriesEn": [
+   "Morocco",
+   "Western Sahara"
+  ]
+ },
+ {
+  "code": "MDL",
+  "flag": "md",
+  "nameZh": "摩爾多瓦列伊",
+  "nameEn": "Moldovan Leu",
+  "countriesZh": [
+   "摩爾多瓦"
+  ],
+  "countriesEn": [
+   "Moldova"
+  ]
+ },
+ {
+  "code": "MGA",
+  "flag": "mg",
+  "nameZh": "馬達加斯加阿里亞里",
+  "nameEn": "Malagasy Ariary",
+  "countriesZh": [
+   "馬達加斯加"
+  ],
+  "countriesEn": [
+   "Madagascar"
+  ]
+ },
+ {
+  "code": "MKD",
+  "flag": "mk",
+  "nameZh": "馬其頓第納爾",
+  "nameEn": "Macedonian Denar",
+  "countriesZh": [
+   "北馬其頓"
+  ],
+  "countriesEn": [
+   "North Macedonia"
+  ]
+ },
+ {
+  "code": "MMK",
+  "flag": "mm",
+  "nameZh": "緬甸元",
+  "nameEn": "Myanmar Kyat",
+  "countriesZh": [
+   "緬甸"
+  ],
+  "countriesEn": [
+   "Myanmar (Burma)"
+  ]
+ },
+ {
+  "code": "MNT",
+  "flag": "mn",
+  "nameZh": "蒙古圖格里克",
+  "nameEn": "Mongolian Tugrik",
+  "countriesZh": [
+   "蒙古"
+  ],
+  "countriesEn": [
+   "Mongolia"
+  ]
+ },
+ {
+  "code": "MOP",
+  "flag": "mo",
+  "nameZh": "澳門元",
+  "nameEn": "Macanese Pataca",
+  "countriesZh": [
+   "中國澳門特別行政區"
+  ],
+  "countriesEn": [
+   "Macao SAR China"
+  ]
+ },
+ {
+  "code": "MRU",
+  "flag": "mr",
+  "nameZh": "茅利塔尼亞烏吉亞",
+  "nameEn": "Mauritanian Ouguiya",
+  "countriesZh": [
+   "茅利塔尼亞"
+  ],
+  "countriesEn": [
+   "Mauritania"
+  ]
+ },
+ {
+  "code": "MUR",
+  "flag": "mu",
+  "nameZh": "模里西斯盧比",
+  "nameEn": "Mauritian Rupee",
+  "countriesZh": [
+   "模里西斯"
+  ],
+  "countriesEn": [
+   "Mauritius"
+  ]
+ },
+ {
+  "code": "MVR",
+  "flag": "mv",
+  "nameZh": "馬爾地夫盧非亞",
+  "nameEn": "Maldivian Rufiyaa",
+  "countriesZh": [
+   "馬爾地夫"
+  ],
+  "countriesEn": [
+   "Maldives"
+  ]
+ },
+ {
+  "code": "MWK",
+  "flag": "mw",
+  "nameZh": "馬拉維克瓦查",
+  "nameEn": "Malawian Kwacha",
+  "countriesZh": [
+   "馬拉威"
+  ],
+  "countriesEn": [
+   "Malawi"
+  ]
+ },
+ {
+  "code": "MXN",
+  "flag": "mx",
+  "nameZh": "墨西哥披索",
+  "nameEn": "Mexican Peso",
+  "countriesZh": [
+   "墨西哥"
+  ],
+  "countriesEn": [
+   "Mexico"
+  ]
+ },
+ {
+  "code": "MYR",
+  "flag": "my",
+  "nameZh": "馬來西亞令吉",
+  "nameEn": "Malaysian Ringgit",
+  "countriesZh": [
+   "馬來西亞"
+  ],
+  "countriesEn": [
+   "Malaysia"
+  ]
+ },
+ {
+  "code": "MZN",
+  "flag": "mz",
+  "nameZh": "莫三比克梅蒂卡爾",
+  "nameEn": "Mozambican Metical",
+  "countriesZh": [
+   "莫三比克"
+  ],
+  "countriesEn": [
+   "Mozambique"
+  ]
+ },
+ {
+  "code": "NAD",
+  "flag": "na",
+  "nameZh": "納米比亞元",
+  "nameEn": "Namibian Dollar",
+  "countriesZh": [
+   "納米比亞"
+  ],
+  "countriesEn": [
+   "Namibia"
+  ]
+ },
+ {
+  "code": "NGN",
+  "flag": "ng",
+  "nameZh": "奈及利亞奈拉",
+  "nameEn": "Nigerian Naira",
+  "countriesZh": [
+   "奈及利亞"
+  ],
+  "countriesEn": [
+   "Nigeria"
+  ]
+ },
+ {
+  "code": "NIO",
+  "flag": "ni",
+  "nameZh": "尼加拉瓜科多巴",
+  "nameEn": "Nicaraguan Córdoba",
+  "countriesZh": [
+   "尼加拉瓜"
+  ],
+  "countriesEn": [
+   "Nicaragua"
+  ]
+ },
+ {
+  "code": "NOK",
+  "flag": "no",
+  "nameZh": "挪威克朗",
+  "nameEn": "Norwegian Krone",
+  "countriesZh": [
+   "挪威",
+   "挪威屬斯瓦巴及尖棉",
+   "布威島"
+  ],
+  "countriesEn": [
+   "Norway",
+   "Svalbard & Jan Mayen",
+   "Bouvet Island"
+  ]
+ },
+ {
+  "code": "NPR",
+  "flag": "np",
+  "nameZh": "尼泊爾盧比",
+  "nameEn": "Nepalese Rupee",
+  "countriesZh": [
+   "尼泊爾"
+  ],
+  "countriesEn": [
+   "Nepal"
+  ]
+ },
+ {
+  "code": "NZD",
+  "flag": "nz",
+  "nameZh": "紐西蘭幣",
+  "nameEn": "New Zealand Dollar",
+  "countriesZh": [
+   "紐西蘭",
+   "庫克群島",
+   "紐埃島",
+   "皮特肯群島",
+   "托克勞群島"
+  ],
+  "countriesEn": [
+   "New Zealand",
+   "Cook Islands",
+   "Niue",
+   "Pitcairn Islands",
+   "Tokelau"
+  ]
+ },
+ {
+  "code": "OMR",
+  "flag": "om",
+  "nameZh": "阿曼里亞爾",
+  "nameEn": "Omani Rial",
+  "countriesZh": [
+   "阿曼"
+  ],
+  "countriesEn": [
+   "Oman"
+  ]
+ },
+ {
+  "code": "PAB",
+  "flag": "pa",
+  "nameZh": "巴拿馬巴波亞",
+  "nameEn": "Panamanian Balboa",
+  "countriesZh": [
+   "巴拿馬"
+  ],
+  "countriesEn": [
+   "Panama"
+  ]
+ },
+ {
+  "code": "PEN",
+  "flag": "pe",
+  "nameZh": "秘魯太陽幣",
+  "nameEn": "Peruvian Sol",
+  "countriesZh": [
+   "秘魯"
+  ],
+  "countriesEn": [
+   "Peru"
+  ]
+ },
+ {
+  "code": "PGK",
+  "flag": "pg",
+  "nameZh": "巴布亞紐幾內亞基那",
+  "nameEn": "Papua New Guinean Kina",
+  "countriesZh": [
+   "巴布亞紐幾內亞"
+  ],
+  "countriesEn": [
+   "Papua New Guinea"
+  ]
+ },
+ {
+  "code": "PHP",
+  "flag": "ph",
+  "nameZh": "菲律賓披索",
+  "nameEn": "Philippine Peso",
+  "countriesZh": [
+   "菲律賓"
+  ],
+  "countriesEn": [
+   "Philippines"
+  ]
+ },
+ {
+  "code": "PKR",
+  "flag": "pk",
+  "nameZh": "巴基斯坦盧比",
+  "nameEn": "Pakistani Rupee",
+  "countriesZh": [
+   "巴基斯坦"
+  ],
+  "countriesEn": [
+   "Pakistan"
+  ]
+ },
+ {
+  "code": "PLN",
+  "flag": "pl",
+  "nameZh": "波蘭茲羅提",
+  "nameEn": "Polish Zloty",
+  "countriesZh": [
+   "波蘭"
+  ],
+  "countriesEn": [
+   "Poland"
+  ]
+ },
+ {
+  "code": "PYG",
+  "flag": "py",
+  "nameZh": "巴拉圭瓜拉尼",
+  "nameEn": "Paraguayan Guarani",
+  "countriesZh": [
+   "巴拉圭"
+  ],
+  "countriesEn": [
+   "Paraguay"
+  ]
+ },
+ {
+  "code": "QAR",
+  "flag": "qa",
+  "nameZh": "卡達里亞爾",
+  "nameEn": "Qatari Riyal",
+  "countriesZh": [
+   "卡達"
+  ],
+  "countriesEn": [
+   "Qatar"
+  ]
+ },
+ {
+  "code": "RON",
+  "flag": "ro",
+  "nameZh": "羅馬尼亞列伊",
+  "nameEn": "Romanian Leu",
+  "countriesZh": [
+   "羅馬尼亞"
+  ],
+  "countriesEn": [
+   "Romania"
+  ]
+ },
+ {
+  "code": "RSD",
+  "flag": "rs",
+  "nameZh": "塞爾維亞戴納",
+  "nameEn": "Serbian Dinar",
+  "countriesZh": [
+   "塞爾維亞"
+  ],
+  "countriesEn": [
+   "Serbia"
+  ]
+ },
+ {
+  "code": "RUB",
+  "flag": "ru",
+  "nameZh": "俄羅斯盧布",
+  "nameEn": "Russian Ruble",
+  "countriesZh": [
+   "俄羅斯"
+  ],
+  "countriesEn": [
+   "Russia"
+  ]
+ },
+ {
+  "code": "RWF",
+  "flag": "rw",
+  "nameZh": "盧安達法郎",
+  "nameEn": "Rwandan Franc",
+  "countriesZh": [
+   "盧安達"
+  ],
+  "countriesEn": [
+   "Rwanda"
+  ]
+ },
+ {
+  "code": "SAR",
+  "flag": "sa",
+  "nameZh": "沙烏地里亞爾",
+  "nameEn": "Saudi Riyal",
+  "countriesZh": [
+   "沙烏地阿拉伯"
+  ],
+  "countriesEn": [
+   "Saudi Arabia"
+  ]
+ },
+ {
+  "code": "SBD",
+  "flag": "sb",
+  "nameZh": "索羅門群島元",
+  "nameEn": "Solomon Islands Dollar",
+  "countriesZh": [
+   "索羅門群島"
+  ],
+  "countriesEn": [
+   "Solomon Islands"
+  ]
+ },
+ {
+  "code": "SCR",
+  "flag": "sc",
+  "nameZh": "塞席爾盧比",
+  "nameEn": "Seychellois Rupee",
+  "countriesZh": [
+   "塞席爾"
+  ],
+  "countriesEn": [
+   "Seychelles"
+  ]
+ },
+ {
+  "code": "SDG",
+  "flag": "sd",
+  "nameZh": "蘇丹鎊",
+  "nameEn": "Sudanese Pound",
+  "countriesZh": [
+   "蘇丹"
+  ],
+  "countriesEn": [
+   "Sudan"
+  ]
+ },
+ {
+  "code": "SEK",
+  "flag": "se",
+  "nameZh": "瑞典克朗",
+  "nameEn": "Swedish Krona",
+  "countriesZh": [
+   "瑞典"
+  ],
+  "countriesEn": [
+   "Sweden"
+  ]
+ },
+ {
+  "code": "SGD",
+  "flag": "sg",
+  "nameZh": "新加坡幣",
+  "nameEn": "Singapore Dollar",
+  "countriesZh": [
+   "新加坡"
+  ],
+  "countriesEn": [
+   "Singapore"
+  ]
+ },
+ {
+  "code": "SHP",
+  "flag": "sh",
+  "nameZh": "聖赫勒拿鎊",
+  "nameEn": "St. Helena Pound",
+  "countriesZh": [
+   "聖赫勒拿島"
+  ],
+  "countriesEn": [
+   "St. Helena"
+  ]
+ },
+ {
+  "code": "SLE",
+  "flag": "sl",
+  "nameZh": "獅子山利昂",
+  "nameEn": "Sierra Leonean Leone",
+  "countriesZh": [
+   "獅子山"
+  ],
+  "countriesEn": [
+   "Sierra Leone"
+  ]
+ },
+ {
+  "code": "SOS",
+  "flag": "so",
+  "nameZh": "索馬利亞先令",
+  "nameEn": "Somali Shilling",
+  "countriesZh": [
+   "索馬利亞"
+  ],
+  "countriesEn": [
+   "Somalia"
+  ]
+ },
+ {
+  "code": "SRD",
+  "flag": "sr",
+  "nameZh": "蘇利南元",
+  "nameEn": "Surinamese Dollar",
+  "countriesZh": [
+   "蘇利南"
+  ],
+  "countriesEn": [
+   "Suriname"
+  ]
+ },
+ {
+  "code": "SSP",
+  "flag": "ss",
+  "nameZh": "南蘇丹鎊",
+  "nameEn": "South Sudanese Pound",
+  "countriesZh": [
+   "南蘇丹"
+  ],
+  "countriesEn": [
+   "South Sudan"
+  ]
+ },
+ {
+  "code": "STN",
+  "flag": "st",
+  "nameZh": "聖多美普林西比多布拉",
+  "nameEn": "São Tomé & Príncipe Dobra",
+  "countriesZh": [
+   "聖多美普林西比"
+  ],
+  "countriesEn": [
+   "São Tomé & Príncipe"
+  ]
+ },
+ {
+  "code": "SYP",
+  "flag": "sy",
+  "nameZh": "敘利亞鎊",
+  "nameEn": "Syrian Pound",
+  "countriesZh": [
+   "敘利亞"
+  ],
+  "countriesEn": [
+   "Syria"
+  ]
+ },
+ {
+  "code": "SZL",
+  "flag": "sz",
+  "nameZh": "史瓦帝尼朗吉尼",
+  "nameEn": "Swazi Lilangeni",
+  "countriesZh": [
+   "史瓦帝尼"
+  ],
+  "countriesEn": [
+   "Eswatini"
+  ]
+ },
+ {
+  "code": "THB",
+  "flag": "th",
+  "nameZh": "泰銖",
+  "nameEn": "Thai Baht",
+  "countriesZh": [
+   "泰國"
+  ],
+  "countriesEn": [
+   "Thailand"
+  ]
+ },
+ {
+  "code": "TJS",
+  "flag": "tj",
+  "nameZh": "塔吉克索莫尼",
+  "nameEn": "Tajikistani Somoni",
+  "countriesZh": [
+   "塔吉克"
+  ],
+  "countriesEn": [
+   "Tajikistan"
+  ]
+ },
+ {
+  "code": "TMT",
+  "flag": "tm",
+  "nameZh": "土庫曼馬納特",
+  "nameEn": "Turkmenistani Manat",
+  "countriesZh": [
+   "土庫曼"
+  ],
+  "countriesEn": [
+   "Turkmenistan"
+  ]
+ },
+ {
+  "code": "TND",
+  "flag": "tn",
+  "nameZh": "突尼西亞第納爾",
+  "nameEn": "Tunisian Dinar",
+  "countriesZh": [
+   "突尼西亞"
+  ],
+  "countriesEn": [
+   "Tunisia"
+  ]
+ },
+ {
+  "code": "TOP",
+  "flag": "to",
+  "nameZh": "東加潘加",
+  "nameEn": "Tongan Paʻanga",
+  "countriesZh": [
+   "東加"
+  ],
+  "countriesEn": [
+   "Tonga"
+  ]
+ },
+ {
+  "code": "TRY",
+  "flag": "tr",
+  "nameZh": "土耳其里拉",
+  "nameEn": "Turkish Lira",
+  "countriesZh": [
+   "土耳其"
+  ],
+  "countriesEn": [
+   "Türkiye"
+  ]
+ },
+ {
+  "code": "TTD",
+  "flag": "tt",
+  "nameZh": "千里達及托巴哥元",
+  "nameEn": "Trinidad & Tobago Dollar",
+  "countriesZh": [
+   "千里達及托巴哥"
+  ],
+  "countriesEn": [
+   "Trinidad & Tobago"
+  ]
+ },
+ {
+  "code": "TWD",
+  "flag": "tw",
+  "nameZh": "新台幣",
+  "nameEn": "New Taiwan Dollar",
+  "countriesZh": [
+   "台灣"
+  ],
+  "countriesEn": [
+   "Taiwan"
+  ]
+ },
+ {
+  "code": "TZS",
+  "flag": "tz",
+  "nameZh": "坦尚尼亞先令",
+  "nameEn": "Tanzanian Shilling",
+  "countriesZh": [
+   "坦尚尼亞"
+  ],
+  "countriesEn": [
+   "Tanzania"
+  ]
+ },
+ {
+  "code": "UAH",
+  "flag": "ua",
+  "nameZh": "烏克蘭格里夫納",
+  "nameEn": "Ukrainian Hryvnia",
+  "countriesZh": [
+   "烏克蘭"
+  ],
+  "countriesEn": [
+   "Ukraine"
+  ]
+ },
+ {
+  "code": "UGX",
+  "flag": "ug",
+  "nameZh": "烏干達先令",
+  "nameEn": "Ugandan Shilling",
+  "countriesZh": [
+   "烏干達"
+  ],
+  "countriesEn": [
+   "Uganda"
+  ]
+ },
+ {
+  "code": "USD",
+  "flag": "us",
+  "nameZh": "美元",
+  "nameEn": "US Dollar",
+  "countriesZh": [
+   "美國",
+   "厄瓜多",
+   "薩爾瓦多",
+   "波多黎各",
+   "東帝汶",
+   "帛琉",
+   "密克羅尼西亞",
+   "馬紹爾群島",
+   "英屬維京群島",
+   "土克斯及開科斯群島",
+   "荷蘭加勒比區",
+   "關島",
+   "美屬薩摩亞",
+   "北馬利安納群島",
+   "美屬維京群島"
+  ],
+  "countriesEn": [
+   "United States",
+   "Ecuador",
+   "El Salvador",
+   "Puerto Rico",
+   "Timor-Leste",
+   "Palau",
+   "Micronesia",
+   "Marshall Islands",
+   "British Virgin Islands",
+   "Turks & Caicos Islands",
+   "Caribbean Netherlands",
+   "Guam",
+   "American Samoa",
+   "Northern Mariana Islands",
+   "U.S. Virgin Islands"
+  ]
+ },
+ {
+  "code": "UYU",
+  "flag": "uy",
+  "nameZh": "烏拉圭披索",
+  "nameEn": "Uruguayan Peso",
+  "countriesZh": [
+   "烏拉圭"
+  ],
+  "countriesEn": [
+   "Uruguay"
+  ]
+ },
+ {
+  "code": "UZS",
+  "flag": "uz",
+  "nameZh": "烏茲別克索姆",
+  "nameEn": "Uzbekistani Som",
+  "countriesZh": [
+   "烏茲別克"
+  ],
+  "countriesEn": [
+   "Uzbekistan"
+  ]
+ },
+ {
+  "code": "VES",
+  "flag": "ve",
+  "nameZh": "委內瑞拉玻利瓦",
+  "nameEn": "Venezuelan Bolívar",
+  "countriesZh": [
+   "委內瑞拉"
+  ],
+  "countriesEn": [
+   "Venezuela"
+  ]
+ },
+ {
+  "code": "VND",
+  "flag": "vn",
+  "nameZh": "越南盾",
+  "nameEn": "Vietnamese Dong",
+  "countriesZh": [
+   "越南"
+  ],
+  "countriesEn": [
+   "Vietnam"
+  ]
+ },
+ {
+  "code": "VUV",
+  "flag": "vu",
+  "nameZh": "萬那杜瓦圖",
+  "nameEn": "Vanuatu Vatu",
+  "countriesZh": [
+   "萬那杜"
+  ],
+  "countriesEn": [
+   "Vanuatu"
+  ]
+ },
+ {
+  "code": "WST",
+  "flag": "ws",
+  "nameZh": "西薩摩亞塔拉",
+  "nameEn": "Samoan Tala",
+  "countriesZh": [
+   "薩摩亞"
+  ],
+  "countriesEn": [
+   "Samoa"
+  ]
+ },
+ {
+  "code": "XAF",
+  "flag": "cm",
+  "nameZh": "中非法郎",
+  "nameEn": "Central African CFA Franc",
+  "countriesZh": [
+   "喀麥隆",
+   "中非共和國",
+   "查德",
+   "剛果（布拉薩）",
+   "赤道幾內亞",
+   "加彭"
+  ],
+  "countriesEn": [
+   "Cameroon",
+   "Central African Republic",
+   "Chad",
+   "Congo - Brazzaville",
+   "Equatorial Guinea",
+   "Gabon"
+  ]
+ },
+ {
+  "code": "XCD",
+  "flag": "ag",
+  "nameZh": "東加勒比元",
+  "nameEn": "East Caribbean Dollar",
+  "countriesZh": [
+   "安地卡及巴布達",
+   "多米尼克",
+   "格瑞那達",
+   "聖克里斯多福及尼維斯",
+   "聖露西亞",
+   "聖文森及格瑞那丁",
+   "安奎拉",
+   "蒙哲臘"
+  ],
+  "countriesEn": [
+   "Antigua & Barbuda",
+   "Dominica",
+   "Grenada",
+   "St. Kitts & Nevis",
+   "St. Lucia",
+   "St. Vincent & Grenadines",
+   "Anguilla",
+   "Montserrat"
+  ]
+ },
+ {
+  "code": "XCG",
+  "flag": "cw",
+  "nameZh": "加勒比盾",
+  "nameEn": "Caribbean Guilder",
+  "countriesZh": [
+   "庫拉索",
+   "荷屬聖馬丁"
+  ],
+  "countriesEn": [
+   "Curaçao",
+   "Sint Maarten"
+  ]
+ },
+ {
+  "code": "XOF",
+  "flag": "sn",
+  "nameZh": "西非法郎",
+  "nameEn": "West African CFA Franc",
+  "countriesZh": [
+   "塞內加爾",
+   "貝南",
+   "布吉納法索",
+   "象牙海岸",
+   "幾內亞比索",
+   "馬利",
+   "尼日",
+   "多哥"
+  ],
+  "countriesEn": [
+   "Senegal",
+   "Benin",
+   "Burkina Faso",
+   "Côte d’Ivoire",
+   "Guinea-Bissau",
+   "Mali",
+   "Niger",
+   "Togo"
+  ]
+ },
+ {
+  "code": "XPF",
+  "flag": "pf",
+  "nameZh": "太平洋法郎",
+  "nameEn": "CFP Franc",
+  "countriesZh": [
+   "法屬玻里尼西亞",
+   "新喀里多尼亞",
+   "瓦利斯群島和富圖那群島"
+  ],
+  "countriesEn": [
+   "French Polynesia",
+   "New Caledonia",
+   "Wallis & Futuna"
+  ]
+ },
+ {
+  "code": "YER",
+  "flag": "ye",
+  "nameZh": "葉門里亞爾",
+  "nameEn": "Yemeni Rial",
+  "countriesZh": [
+   "葉門"
+  ],
+  "countriesEn": [
+   "Yemen"
+  ]
+ },
+ {
+  "code": "ZAR",
+  "flag": "za",
+  "nameZh": "南非蘭特",
+  "nameEn": "South African Rand",
+  "countriesZh": [
+   "南非"
+  ],
+  "countriesEn": [
+   "South Africa"
+  ]
+ },
+ {
+  "code": "ZMW",
+  "flag": "zm",
+  "nameZh": "尚比亞克瓦查",
+  "nameEn": "Zambian Kwacha",
+  "countriesZh": [
+   "尚比亞"
+  ],
+  "countriesEn": [
+   "Zambia"
+  ]
+ },
+ {
+  "code": "ZWG",
+  "flag": "zw",
+  "nameZh": "辛巴威金",
+  "nameEn": "Zimbabwe Gold",
+  "countriesZh": [
+   "辛巴威"
+  ],
+  "countriesEn": [
+   "Zimbabwe"
+  ]
+ }
+]
