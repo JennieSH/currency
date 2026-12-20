@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { strings, systemLang, type Lang } from './i18n';
 import { useRates } from './rates';
 import { useAppState } from './store';
+import { activate } from './lib/active';
 import Home from './Home';
 import ListPage from './ListPage';
 import Settings from './Settings';
@@ -59,8 +60,9 @@ export default function App() {
   const togglePin = (code: string) =>
     setState((s) => {
       const pinned = s.pinned.includes(code) ? s.pinned.filter((c) => c !== code) : [...s.pinned, code];
-      const active = pinned.includes(s.active) ? s.active : (pinned[0] ?? s.active);
-      return { ...s, pinned, active, fresh: active !== s.active ? true : s.fresh };
+      const next = { ...s, pinned };
+      if (pinned.includes(s.active) || !pinned[0]) return next;
+      return activate(next, pinned[0], rates.status === 'ok' ? rates.data.rates : null);
     });
 
   if (view === 'list')
