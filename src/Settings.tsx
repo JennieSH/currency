@@ -1,5 +1,6 @@
 import type { Dispatch, SetStateAction } from 'react';
-import { formatDate, type Lang, type Strings } from './i18n';
+import type { Strings } from './i18n';
+import { formatDateTime } from './lib/format';
 import type { RatesState } from './rates';
 import type { AppState, LangPref, ThemePref } from './store';
 import { IconBack } from './icons';
@@ -8,7 +9,6 @@ type Props = {
   state: AppState;
   setState: Dispatch<SetStateAction<AppState>>;
   rates: RatesState;
-  lang: Lang;
   t: Strings;
   onBack: () => void;
 };
@@ -25,7 +25,7 @@ function Segmented<T extends string>({ value, options, onChange }: { value: T; o
   );
 }
 
-export default function Settings({ state, setState, rates, lang, t, onBack }: Props) {
+export default function Settings({ state, setState, rates, t, onBack }: Props) {
   return (
     <div className="page">
       <header className="settings-header">
@@ -57,7 +57,7 @@ export default function Settings({ state, setState, rates, lang, t, onBack }: Pr
           <h2>{t.rates}</h2>
           <dl className="info">
             <dt>{t.updatedAt}</dt>
-            <dd>{rates.status === 'ok' ? formatDate(rates.data.updated, lang, true) : '—'}</dd>
+            <dd>{rates.status === 'ok' ? formatDateTime(rates.data.updated) : '—'}</dd>
             <dt>{t.source}</dt>
             <dd>
               <a href="https://www.exchangerate-api.com" target="_blank" rel="noreferrer">ExchangeRate-API</a>

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { evaluate, pressKey, type Key } from './expr';
-import { formatAmount, formatExpression } from './format';
+import { formatAmount, formatDateTime, formatExpression } from './format';
 import { convert } from './convert';
 
 const type = (keys: string, start = '') => [...keys].reduce((e, k) => pressKey(e, k as Key), start);
@@ -47,4 +47,10 @@ describe('convert', () => {
   it('converts through the base', () => expect(convert(3200, 'TWD', 'JPY', rates)).toBe(16000));
   it('returns the amount for the same currency', () => expect(convert(5, 'TWD', 'TWD', rates)).toBe(5));
   it('returns null for an unknown currency', () => expect(convert(5, 'TWD', 'XYZ', rates)).toBeNull());
+});
+
+describe('formatDateTime', () => {
+  const local = (...a: [number, number, number, number, number]) => new Date(...a).getTime() / 1000;
+  it('formats as YYYY-MM-DD HH:mm in local time', () => expect(formatDateTime(local(2026, 11, 20, 8, 2))).toBe('2026-12-20 08:02'));
+  it('pads single digits', () => expect(formatDateTime(local(2027, 0, 5, 0, 0))).toBe('2027-01-05 00:00'));
 });

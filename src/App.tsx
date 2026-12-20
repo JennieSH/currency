@@ -75,7 +75,7 @@ export default function App() {
       />
     );
   if (view === 'settings')
-    return <Settings state={state} setState={setState} rates={rates} lang={lang} t={t} onBack={() => go(settingsFrom.current)} />;
+    return <Settings state={state} setState={setState} rates={rates} t={t} onBack={() => go(settingsFrom.current)} />;
 
   return (
     <Home

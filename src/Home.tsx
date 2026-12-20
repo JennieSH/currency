@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState, type Dispatch, type SetStateAction } from 'react';
 import { BY_CODE, flagUrl } from './data/currencies';
-import { currencyName, formatDate, type Lang, type Strings } from './i18n';
+import { currencyName, type Lang, type Strings } from './i18n';
 import { convert } from './lib/convert';
 import { evaluate, hasOperator, pressKey, type Key } from './lib/expr';
-import { formatAmount, formatExpression } from './lib/format';
+import { formatAmount, formatDateTime, formatExpression } from './lib/format';
 import { STALE_AFTER_SECONDS, type RatesState } from './rates';
 import type { AppState } from './store';
-import { IconClose, IconGear, IconList } from './icons';
+import { IconChevronDown, IconGear, IconPlus } from './icons';
 
 type Props = {
   state: AppState;
@@ -87,67 +87,72 @@ export default function Home({ state, setState, rates, lang, t, onOpenList, onOp
 
   return (
     <div className="home">
-      <main className="cards-scroll">
-        <RatesBanner rates={rates} lang={lang} t={t} />
-        {pinned.length === 0 ? (
-          <div className="empty">
-            <p>{t.emptyTitle}</p>
-            <button className="pill" onClick={onOpenList}>{t.addCurrencies}</button>
-          </div>
-        ) : (
-          <CardList
-            codes={pinned}
-            onTap={selectCard}
-            onReorder={reorder}
-            onUnpin={onUnpin}
-            unpinLabel={t.unpin}
-            render={(code) => {
-              const c = BY_CODE[code];
-              const isActive = code === active && inputOpen;
-              const showExpr = code === active && hasOperator(expr);
-              const main = code === active
-                ? expr === '' ? '0' : fresh && !hasOperator(expr) ? formatAmount(amount) : formatExpression(expr)
-                : formatAmount(valueOf(code));
-              return (
-                <div className={`card${isActive ? ' active' : ''}`}>
-                  <img className="flag" src={flagUrl(c)} alt="" draggable={false} />
-                  <span className="code">{c.code}</span>
-                  <span className="value">
-                    <span className="amount" style={{ fontSize: fontSizeFor(main) }}>{main}</span>
-                    <span className="sub">{showExpr ? `= ${formatAmount(amount)}` : currencyName(c, lang)}</span>
-                  </span>
-                </div>
-              );
-            }}
-          />
-        )}
-        <p className="attribution">
-          <a href="https://www.exchangerate-api.com" target="_blank" rel="noreferrer">Rates by ExchangeRate-API</a>
-        </p>
-      </main>
+      <div className="home-main">
+        <header className="home-bar">
+          <span className="updated">
+            {rates.status === 'ok' ? t.updatedShort(formatDateTime(rates.data.updated)) : ''}
+          </span>
+          <span className="home-tools">
+            <button className="tool" onClick={onOpenList} aria-label={t.manageCurrencies}><IconPlus /></button>
+            <button className="tool" onClick={onOpenSettings} aria-label={t.settings}><IconGear /></button>
+          </span>
+        </header>
+        <main className="cards-scroll">
+          <RatesBanner rates={rates} t={t} />
+          {pinned.length === 0 ? (
+            <div className="empty">
+              <p>{t.emptyTitle}</p>
+              <button className="pill" onClick={onOpenList}>{t.addCurrencies}</button>
+            </div>
+          ) : (
+            <CardList
+              codes={pinned}
+              onTap={selectCard}
+              onReorder={reorder}
+              onUnpin={onUnpin}
+              unpinLabel={t.unpin}
+              render={(code) => {
+                const c = BY_CODE[code];
+                const isActive = code === active && inputOpen;
+                const showExpr = code === active && hasOperator(expr);
+                const main = code === active
+                  ? expr === '' ? '0' : fresh && !hasOperator(expr) ? formatAmount(amount) : formatExpression(expr)
+                  : formatAmount(valueOf(code));
+                return (
+                  <div className={`card${isActive ? ' active' : ''}`}>
+                    <img className="flag" src={flagUrl(c)} alt="" draggable={false} />
+                    <span className="code">{c.code}</span>
+                    <span className="value">
+                      <span className="amount" style={{ fontSize: fontSizeFor(main) }}>{main}</span>
+                      <span className="sub">{showExpr ? `= ${formatAmount(amount)}` : currencyName(c, lang)}</span>
+                    </span>
+                  </div>
+                );
+              }}
+            />
+          )}
+          <p className="attribution">
+            <a href="https://www.exchangerate-api.com" target="_blank" rel="noreferrer">Rates by ExchangeRate-API</a>
+          </p>
+        </main>
+      </div>
 
-      {inputOpen && pinned.length > 0 ? (
+      {inputOpen && pinned.length > 0 && (
         <Keypad
           onKey={press}
           onClose={isDesktop ? undefined : () => setState((s) => ({ ...s, inputOpen: false }))}
-          onList={onOpenList}
-          onSettings={onOpenSettings}
           t={t}
         />
-      ) : (
-        <button className="fab" onClick={onOpenList} aria-label={t.currencyList}>
-          <IconList />
-        </button>
       )}
     </div>
   );
 }
 
-function RatesBanner({ rates, lang, t }: { rates: RatesState; lang: Lang; t: Strings }) {
+function RatesBanner({ rates, t }: { rates: RatesState; t: Strings }) {
   if (rates.status === 'loading') return null;
   if (rates.status === 'error') return <div className="banner">{t.noRates}</div>;
   const { updated } = rates.data;
-  const date = formatDate(updated, lang);
+  const date = formatDateTime(updated);
   if (rates.offline) return <div className="banner">{t.offline(date)}</div>;
   if (Date.now() / 1000 - updated > STALE_AFTER_SECONDS) return <div className="banner">{t.stale(date)}</div>;
   return null;
@@ -155,32 +160,15 @@ function RatesBanner({ rates, lang, t }: { rates: RatesState; lang: Lang; t: Str
 
 const KEYS: (Key | 'C')[] = ['7', '8', '9', '×', '4', '5', '6', '÷', '1', '2', '3', '−', '0', '.', 'C', '+'];
 
-function Keypad({
-  onKey,
-  onClose,
-  onList,
-  onSettings,
-  t,
-}: {
-  onKey: (k: Key | 'C') => void;
-  onClose?: () => void;
-  onList: () => void;
-  onSettings: () => void;
-  t: Strings;
-}) {
+/** Keypad. onClose is left out on desktop, where the keypad always stays open. */
+function Keypad({ onKey, onClose, t }: { onKey: (k: Key | 'C') => void; onClose?: () => void; t: Strings }) {
   return (
     <section className="keypad">
-      <div className="keypad-bar">
-        {onClose ? (
-          <button className="tool" onClick={onClose} aria-label={t.closeInput}><IconClose /></button>
-        ) : (
-          <span className="tool-spacer" />
-        )}
-        <span className="keypad-tools">
-          <button className="tool" onClick={onSettings} aria-label={t.settings}><IconGear /></button>
-          <button className="tool" onClick={onList} aria-label={t.currencyList}><IconList /></button>
-        </span>
-      </div>
+      {onClose && (
+        <div className="keypad-bar">
+          <button className="tool" onClick={onClose} aria-label={t.closeInput}><IconChevronDown /></button>
+        </div>
+      )}
       <div className="keys">
         {KEYS.map((k) => (
           <button

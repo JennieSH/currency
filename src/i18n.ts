@@ -29,8 +29,9 @@ const STRINGS = {
     unpinTitle: (code: string, name: string) => `取消釘選 ${code} ${name}？`,
     unpinBody: '首頁將不再顯示這個貨幣。',
     cancel: '取消',
-    closeInput: '關閉鍵盤',
-    currencyList: '貨幣列表',
+    closeInput: '收起鍵盤',
+    manageCurrencies: '管理貨幣',
+    updatedShort: (d: string) => `${d} 更新`,
     clear: '清除',
   },
   en: {
@@ -59,8 +60,9 @@ const STRINGS = {
     unpinTitle: (code: string, name: string) => `Unpin ${code} ${name}?`,
     unpinBody: 'It will no longer show on the home screen.',
     cancel: 'Cancel',
-    closeInput: 'Close keypad',
-    currencyList: 'Currency list',
+    closeInput: 'Hide keypad',
+    manageCurrencies: 'Manage currencies',
+    updatedShort: (d: string) => `Updated ${d}`,
     clear: 'Clear',
   },
 };
@@ -72,12 +74,4 @@ export const currencyName = (c: Currency, lang: Lang) => (lang === 'zh' ? c.name
 
 export function systemLang(): Lang {
   return navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en';
-}
-
-export function formatDate(unixSeconds: number, lang: Lang, withTime = false): string {
-  return new Intl.DateTimeFormat(lang === 'zh' ? 'zh-TW' : 'en-US', {
-    month: 'numeric',
-    day: 'numeric',
-    ...(withTime ? { year: 'numeric', hour: '2-digit', minute: '2-digit' } : {}),
-  }).format(new Date(unixSeconds * 1000));
 }
