@@ -1,17 +1,12 @@
 import { useEffect, useState } from 'react';
 import { BY_CODE, DEFAULT_PINNED } from './data/currencies';
+import type { Calc } from './lib/active';
 
 export type ThemePref = 'auto' | 'light' | 'dark';
 export type LangPref = 'auto' | 'zh' | 'en';
 
-export type AppState = {
+export type AppState = Calc & {
   pinned: string[];
-  /** Currency the expression is typed in. */
-  active: string;
-  /** Raw calculator expression, e.g. "1000+50". */
-  expr: string;
-  /** Next digit replaces expr instead of appending (after switching currency). */
-  fresh: boolean;
   inputOpen: boolean;
   lang: LangPref;
   theme: ThemePref;
@@ -24,6 +19,7 @@ const DEFAULT: AppState = {
   active: 'TWD',
   expr: '1000',
   fresh: true,
+  exact: null,
   inputOpen: true,
   lang: 'auto',
   theme: 'auto',

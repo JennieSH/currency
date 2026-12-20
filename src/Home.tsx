@@ -2,7 +2,8 @@ import { useEffect, useRef, useState, type Dispatch, type SetStateAction } from 
 import { BY_CODE, flagUrl } from './data/currencies';
 import { currencyName, type Lang, type Strings } from './i18n';
 import { convert } from './lib/convert';
-import { evaluate, hasOperator, pressKey, type Key } from './lib/expr';
+import { activate, currentAmount } from './lib/active';
+import { hasOperator, pressKey, type Key } from './lib/expr';
 import { formatAmount, formatDateTime, formatExpression } from './lib/format';
 import { STALE_AFTER_SECONDS, type RatesState } from './rates';
 import type { AppState } from './store';
@@ -37,13 +38,6 @@ const LONG_PRESS_MS = 400;
 const MOVE_SLOP = 8;
 const SWIPE_OPEN = 88;
 
-/** Turn a converted value into an expression the user can keep typing on. */
-function valueToExpr(v: number | null): string {
-  if (v === null || !Number.isFinite(v)) return '';
-  const s = String(Math.abs(v) < 0.01 && v !== 0 ? Number(v.toPrecision(3)) : Math.round(v * 100) / 100);
-  return /e/i.test(s) || s.startsWith('-') ? '' : s;
-}
-
 function fontSizeFor(text: string): number {
   const len = text.length;
   return len <= 10 ? 34 : Math.max(16, Math.floor((34 * 10) / len));
@@ -53,7 +47,7 @@ export default function Home({ state, setState, rates, lang, t, onOpenList, onOp
   const { pinned, active, expr, fresh } = state;
   const isDesktop = useIsDesktop();
   const inputOpen = state.inputOpen || isDesktop;
-  const amount = evaluate(expr);
+  const amount = currentAmount(state);
 
   // When the keypad opens or another card becomes active, make sure that card
   // is visible above the keypad instead of hidden behind it.
@@ -66,7 +60,8 @@ export default function Home({ state, setState, rates, lang, t, onOpenList, onOp
         ?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     });
     return () => cancelAnimationFrame(frame);
-  }, [active, showKeypad]);  const rateTable = rates.status === 'ok' ? rates.data.rates : null;
+  }, [active, showKeypad]);
+  const rateTable = rates.status === 'ok' ? rates.data.rates : null;
 
   const valueOf = (code: string) => {
     if (code === active) return amount;
@@ -76,17 +71,16 @@ export default function Home({ state, setState, rates, lang, t, onOpenList, onOp
 
   const selectCard = (code: string) => {
     setState((s) => {
-      if (code === s.active) return { ...s, inputOpen: true };
-      return { ...s, active: code, expr: valueToExpr(valueOf(code)), fresh: true, inputOpen: true };
+      return { ...activate(s, code, rateTable), inputOpen: true };
     });
   };
 
   const press = (key: Key | 'C') =>
     setState((s) => {
-      if (key === 'C') return { ...s, expr: '', fresh: false };
+      if (key === 'C') return { ...s, expr: '', fresh: false, exact: null };
       const isOp = ['+', '−', '×', '÷'].includes(key);
       const start = s.fresh && !isOp ? '' : s.expr;
-      return { ...s, expr: pressKey(start, key), fresh: false };
+      return { ...s, expr: pressKey(start, key), fresh: false, exact: null };
     });
 
   const reorder = (from: number, to: number) =>

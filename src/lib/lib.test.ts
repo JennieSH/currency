@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { evaluate, pressKey, type Key } from './expr';
 import { formatAmount, formatDateTime, formatExpression } from './format';
 import { convert } from './convert';
+import { activate, currentAmount, valueToExpr, type Calc } from './active';
 
 const type = (keys: string, start = '') => [...keys].reduce((e, k) => pressKey(e, k as Key), start);
 
@@ -53,4 +54,37 @@ describe('formatDateTime', () => {
   const local = (...a: [number, number, number, number, number]) => new Date(...a).getTime() / 1000;
   it('formats as YYYY-MM-DD HH:mm in local time', () => expect(formatDateTime(local(2026, 11, 20, 8, 2))).toBe('2026-12-20 08:02'));
   it('pads single digits', () => expect(formatDateTime(local(2027, 0, 5, 0, 0))).toBe('2027-01-05 00:00'));
+});
+
+describe('activate', () => {
+  const rates = { USD: 1, TWD: 30.72, JPY: 155.9, KRW: 1405.3 };
+  const start: Calc = { active: 'TWD', expr: '1000', fresh: true, exact: null };
+
+  it('converts into the new currency and shows it rounded', () => {
+    const c = activate(start, 'USD', rates);
+    expect(c.expr).toBe('32.55');
+    expect(currentAmount(c)).toBeCloseTo(1000 / 30.72, 10);
+  });
+  it('does not drift when switching back and forth', () => {
+    let c = start;
+    for (const code of ['USD', 'JPY', 'USD', 'KRW', 'TWD']) c = activate(c, code, rates);
+    expect(currentAmount(c)).toBeCloseTo(1000, 9);
+    expect(c.expr).toBe('1000');
+  });
+  it('keeps other currencies stable after a switch', () => {
+    const before = convert(1000, 'TWD', 'KRW', rates)!;
+    const c = activate(start, 'USD', rates);
+    expect(convert(currentAmount(c)!, 'USD', 'KRW', rates)).toBeCloseTo(before, 9);
+  });
+  it('uses the typed expression once the user edits it', () => {
+    const c = { ...activate(start, 'USD', rates), fresh: false, exact: null, expr: '32.55×2' };
+    expect(currentAmount(c)).toBeCloseTo(65.1);
+  });
+  it('returns the same state for the active currency', () => expect(activate(start, 'TWD', rates)).toBe(start));
+});
+
+describe('valueToExpr', () => {
+  it('rounds to 2 decimals', () => expect(valueToExpr(7.01234)).toBe('7.01'));
+  it('keeps tiny values visible', () => expect(valueToExpr(0.0000412345)).toBe('0.0000412'));
+  it('is empty for null', () => expect(valueToExpr(null)).toBe(''));
 });
