@@ -2,6 +2,16 @@
 
 A currency converter PWA you can add to your phone's home screen, deployed on GitHub Pages.
 
+## Screenshots
+
+| Home | Dark mode | Currency list | Settings |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/home.png" width="200" alt="Home screen with currency cards and keypad"> | <img src="docs/screenshots/home-dark.png" width="200" alt="Home screen in dark mode"> | <img src="docs/screenshots/list.png" width="200" alt="Currency list with pinned and popular currencies"> | <img src="docs/screenshots/settings.png" width="200" alt="Settings for language and appearance"> |
+
+On desktop, the keypad sits beside the cards:
+
+<img src="docs/screenshots/desktop.png" width="800" alt="Desktop layout with cards on the left and keypad on the right">
+
 ## Development
 
 Requires Node 26 (see `.nvmrc`; run `nvm use`).
