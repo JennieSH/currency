@@ -60,7 +60,7 @@ Banks set their own buy and sell rates and may charge fees. This app shows the m
 Check the update time at the top. The app also shows a notice when rates are more than three days old.
 
 **Which devices has it been tested on?**
-The features above were checked in Chrome on a Mac, including at phone size. They have not been verified on a physical iPhone or Android phone, or in other browsers.
+It works on iPhone and in Chrome on a Mac. It has not been verified on a physical Android phone or in other desktop browsers.
 
 ## Tech
 
