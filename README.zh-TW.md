@@ -2,37 +2,76 @@
 
 [English](README.md) | 繁體中文
 
-可以加到手機主畫面的匯率換算 PWA，部署在 GitHub Pages。
+輸入一個金額，同時看到多種貨幣的換算結果，還能邊算邊換。適合出國旅遊、海外購物，或經常需要比較各國價格的人。
+
+**[開啟 App](https://jenniesh.github.io/currency/)**，免費使用，不用註冊。
+
+## 特色
+
+- **多種貨幣一次看**：輸入一次金額，所有釘選的貨幣會一起更新。
+- **內建計算機**：輸入 `1200+350×2`，馬上看到換算後的總額。
+- **離線也能用**：開啟過一次之後，沒有網路時會使用上次儲存的匯率。
+- **153 種貨幣**：可以用貨幣代碼、貨幣名稱或國家搜尋，中英文都可以。
 
 ## 畫面截圖
 
-| 首頁 | 深色模式 | 貨幣列表 | 設定 |
+| 換算與計算 | 深色模式 | 貨幣列表 | 設定 |
 | :---: | :---: | :---: | :---: |
-| <img src="docs/screenshots/home.png" width="200" alt="首頁，有貨幣卡片和數字鍵盤"> | <img src="docs/screenshots/home-dark.png" width="200" alt="深色模式的首頁"> | <img src="docs/screenshots/list.png" width="200" alt="貨幣列表，列出已釘選和熱門貨幣"> | <img src="docs/screenshots/settings.png" width="200" alt="語言和外觀設定"> |
+| <img src="docs/screenshots/home.png" width="200" alt="首頁，將 1,200+350×2 新台幣換算成三種貨幣"> | <img src="docs/screenshots/home-dark.png" width="200" alt="深色模式的首頁"> | <img src="docs/screenshots/list.png" width="200" alt="貨幣列表，列出已釘選和熱門貨幣"> | <img src="docs/screenshots/settings.png" width="200" alt="語言和外觀設定"> |
 
 在電腦上，數字鍵盤會顯示在卡片旁邊：
 
 <img src="docs/screenshots/desktop.png" width="800" alt="電腦版版面，左邊是卡片，右邊是數字鍵盤">
 
+## 開始使用
+
+1. 用瀏覽器開啟 [App](https://jenniesh.github.io/currency/)。
+2. 點一下你手上的貨幣，輸入金額。
+3. 其他卡片會顯示換算後的金額。
+
+想像一般 App 一樣開啟，可以把它加到手機主畫面：
+
+- **iPhone（Safari）**：分享 → 加入主畫面
+- **Android（Chrome）**：選單 → 加到主畫面
+
+## 使用方式
+
+| 想做的事 | 操作 |
+| --- | --- |
+| 改用另一種貨幣換算 | 點一下該貨幣的卡片，目前的金額會跟著換算過去。 |
+| 新增貨幣 | 點 **+**，再從列表選擇。 |
+| 移除貨幣 | 將卡片往左滑，再點 **取消釘選**。 |
+| 調整順序 | 長按卡片後拖曳。 |
+| 清除金額 | 點 **C**。 |
+| 切換語言或外觀 | 點齒輪圖示，可選中文或英文、淺色或深色。選 **自動** 會跟隨裝置設定。 |
+
+## 使用前請留意
+
+- **這裡顯示的是市場中間價，不是銀行牌告匯率。** 在銀行、刷卡或換匯櫃台實際換到的金額會不一樣。
+- **匯率每天更新一次。** 上次更新的時間顯示在首頁上方。
+- **設定只存在目前的瀏覽器。** 釘選的貨幣和偏好設定不會在裝置之間同步，清除網站資料後會恢復預設值。
+
+## 常見問題
+
+**為什麼結果和銀行不一樣？**
+銀行有自己的買賣價，也可能收手續費。這個 App 顯示的是市場中間價。
+
+**怎麼知道匯率是不是舊的？**
+看首頁上方的更新時間。匯率超過三天沒更新時，App 也會顯示提醒。
+
+**在哪些裝置上測試過？**
+iPhone 和 Mac 的 Chrome 都可以正常使用。尚未在 Android 實機和其他電腦瀏覽器上確認。
+
+## 技術介紹
+
+- **React 和 TypeScript**，以 Vite 建置，沒有後端。
+- **GitHub Actions** 每天抓取一次匯率並重新部署網站，使用者不會直接呼叫匯率 API。
+- **Service worker 和 local storage** 保存 App 和上次的匯率，離線時也能使用。
+- **小型算式解析器**負責計算機功能，先乘除後加減。
+- **切換貨幣時保留完整精度**，來回切換不會累積四捨五入的誤差。
+
+匯率資料來源：[ExchangeRate-API](https://www.exchangerate-api.com)。
+
 ## 開發
 
-需要 Node 26（版本寫在 `.nvmrc`，可執行 `nvm use` 切換）。
-
-```bash
-npm install
-npm run dev        # http://localhost:5173/currency/
-npm test           # 算式、換算和格式化的單元測試
-npm run build
-```
-
-- 貨幣列表和國旗由 `scripts/gen-currencies.mjs` 產生（`src/data/currencies.json`、`public/flags/`）。
-- 匯率由 `scripts/fetch-rates.mjs` 從 open.er-api.com 抓取，寫入 `public/rates.json`。
-
-## 部署
-
-1. 在 GitHub 建立名為 `currency` 的公開 repo，並推送到 `main`。
-2. 到 repo 的 Settings → Pages，將 Source 設為 **GitHub Actions**。
-3. 之後每次推送，`Deploy` workflow 都會自動建置並部署。
-4. `Update rates` workflow 每天 00:30 UTC（台灣時間 08:30）執行：抓取最新匯率、commit `rates.json`，然後重新部署。也可以在 Actions 分頁手動執行。
-
-匯率為市場中間價，資料來源：[ExchangeRate-API](https://www.exchangerate-api.com)。
+環境設定、專案結構和部署方式請見[開發說明](docs/DEVELOPMENT.md)（英文）。
