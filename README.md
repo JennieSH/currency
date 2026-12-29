@@ -1,5 +1,7 @@
 # 匯率 FX
 
+English | [繁體中文](README.zh-TW.md)
+
 A currency converter PWA you can add to your phone's home screen, deployed on GitHub Pages.
 
 ## Screenshots
