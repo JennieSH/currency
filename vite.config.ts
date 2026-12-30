@@ -32,7 +32,7 @@ export default defineConfig({
           {
             urlPattern: ({ url }) => url.pathname.endsWith('/rates.json'),
             handler: 'NetworkFirst',
-            options: { cacheName: 'rates', networkTimeoutSeconds: 5 },
+            options: { cacheName: 'currency-rates', networkTimeoutSeconds: 5 },
           },
         ],
       },

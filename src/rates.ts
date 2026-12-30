@@ -7,7 +7,7 @@ export type RatesState =
   | { status: 'error' }
   | { status: 'ok'; data: RatesFile; offline: boolean };
 
-const CACHE_KEY = 'fx-rates';
+const CACHE_KEY = 'currency:rates';
 export const STALE_AFTER_SECONDS = 3 * 24 * 3600;
 
 function cached(): RatesFile | null {
