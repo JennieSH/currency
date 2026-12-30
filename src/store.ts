@@ -12,7 +12,8 @@ export type AppState = Calc & {
   theme: ThemePref;
 };
 
-const KEY = 'fx-state';
+// Other projects on the same github.io domain share this storage, so names start with the project name.
+const KEY = 'currency:state';
 
 const DEFAULT: AppState = {
   pinned: DEFAULT_PINNED,
